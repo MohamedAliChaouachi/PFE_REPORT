@@ -1,0 +1,792 @@
+This is pdfTeX, Version 3.1415926-2.5-1.40.14 (TeX Live 2013/Debian) (format=pdflatex 2015.5.18)  10 NOV 2015 10:13
+entering extended mode
+ restricted \write18 enabled.
+ %&-line parsing enabled.
+**page_garde.tex
+(./page_garde.tex
+LaTeX2e <2011/06/27>
+Babel <3.9h> and hyphenation patterns for 8 languages loaded.
+
+! LaTeX Error: Missing \begin{document}.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.3 \hspace{-1cm}
+                 
+You're in trouble here.  Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+! Undefined control sequence.
+l.5 \includegraphics
+                    [width=1.1\columnwidth]{LogoISI}\\
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+Missing character: There is no [ in font nullfont!
+Missing character: There is no w in font nullfont!
+Missing character: There is no i in font nullfont!
+Missing character: There is no d in font nullfont!
+Missing character: There is no t in font nullfont!
+Missing character: There is no h in font nullfont!
+Missing character: There is no = in font nullfont!
+Missing character: There is no 1 in font nullfont!
+Missing character: There is no . in font nullfont!
+Missing character: There is no 1 in font nullfont!
+! Missing number, treated as zero.
+<to be read again> 
+                   ]
+l.5 \includegraphics[width=1.1\columnwidth]
+                                           {LogoISI}\\
+A number should have been here; I inserted `0'.
+(If you can't figure out why I needed to see a number,
+look up `weird error' in the index to The TeXbook.)
+
+! Illegal unit of measure (pt inserted).
+<to be read again> 
+                   ]
+l.5 \includegraphics[width=1.1\columnwidth]
+                                           {LogoISI}\\
+Dimensions can be in units of em, ex, in, pt, pc,
+cm, mm, dd, cc, nd, nc, bp, or sp; but yours is a new one!
+I'll assume that you meant to say pt, for printer's points.
+To recover gracefully from this error, it's best to
+delete the erroneous units; e.g., type `2' to delete
+two letters. (See Chapter 27 of The TeXbook.)
+
+Missing character: There is no ] in font nullfont!
+Missing character: There is no L in font nullfont!
+Missing character: There is no o in font nullfont!
+Missing character: There is no g in font nullfont!
+Missing character: There is no o in font nullfont!
+Missing character: There is no I in font nullfont!
+Missing character: There is no S in font nullfont!
+Missing character: There is no I in font nullfont!
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <7> on input line 6.
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <5> on input line 6.
+! Undefined control sequence.
+l.10 \footnotesize
+                  
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+
+LaTeX Font Warning: Font shape `OT1/cmr/bx/sc' undefined
+(Font)              using `OT1/cmr/bx/n' instead on input line 11.
+
+Missing character: There is no √ in font cmbx10!
+Missing character: There is no © in font cmbx10!
+
+Overfull \hbox (51.90945pt too wide) in paragraph at lines 11--11
+ []\OT1/cmr/bx/n/10 Rpublique 
+ []
+
+
+Overfull \hbox (34.57758pt too wide) in paragraph at lines 11--11
+ \OT1/cmr/bx/n/10 Tunisi- 
+ []
+
+
+Overfull \hbox (23.31934pt too wide) in paragraph at lines 11--11
+ \OT1/cmr/bx/n/10 enne 
+ []
+
+Missing character: There is no √ in font cmbx10!
+Missing character: There is no ® in font cmbx10!
+Missing character: There is no √ in font cmbx10!
+Missing character: There is no © in font cmbx10!
+
+Overfull \hbox (42.7095pt too wide) in paragraph at lines 13--13
+ []\OT1/cmr/bx/sc/10 Ministre 
+ []
+
+
+Overfull \hbox (11.65967pt too wide) in paragraph at lines 13--13
+ \OT1/cmr/bx/sc/10 de 
+ []
+
+
+Overfull \hbox (73.85518pt too wide) in paragraph at lines 13--13
+ \OT1/cmr/bx/sc/10 l'enseignement 
+ []
+
+
+Overfull \hbox (14.75824pt too wide) in paragraph at lines 13--13
+ \OT1/cmr/bx/sc/10 su- 
+ []
+
+
+Overfull \hbox (30.71515pt too wide) in paragraph at lines 13--13
+ \OT1/cmr/bx/sc/10 prieur 
+ []
+
+
+Overfull \hbox (9.74301pt too wide) in paragraph at lines 13--13
+ []\OT1/cmr/bx/sc/10 et 
+ []
+
+
+Overfull \hbox (11.65967pt too wide) in paragraph at lines 13--13
+ \OT1/cmr/bx/sc/10 de 
+ []
+
+
+Overfull \hbox (8.78465pt too wide) in paragraph at lines 13--13
+ \OT1/cmr/bx/sc/10 la 
+ []
+
+
+Overfull \hbox (47.64563pt too wide) in paragraph at lines 13--13
+ \OT1/cmr/bx/sc/10 recherche 
+ []
+
+
+Overfull \hbox (16.6749pt too wide) in paragraph at lines 13--13
+ \OT1/cmr/bx/sc/10 sci- 
+ []
+
+
+Overfull \hbox (15.49298pt too wide) in paragraph at lines 13--13
+ \OT1/cmr/bx/sc/10 en- 
+ []
+
+
+Overfull \hbox (31.78456pt too wide) in paragraph at lines 13--13
+ \OT1/cmr/bx/sc/10 tifique 
+ []
+
+Missing character: There is no √ in font cmbx10!
+Missing character: There is no © in font cmbx10!
+
+Overfull \hbox (46.39003pt too wide) in paragraph at lines 14--14
+ []\OT1/cmr/bx/sc/10 Universit 
+ []
+
+
+Overfull \hbox (11.65967pt too wide) in paragraph at lines 14--14
+ \OT1/cmr/bx/sc/10 de 
+ []
+
+
+Overfull \hbox (17.2638pt too wide) in paragraph at lines 14--14
+ \OT1/cmr/bx/sc/10 Tu- 
+ []
+
+
+Overfull \hbox (14.11935pt too wide) in paragraph at lines 14--14
+ \OT1/cmr/bx/sc/10 nis 
+ []
+
+
+Overfull \hbox (10.74994pt too wide) in paragraph at lines 14--14
+ \OT1/cmr/bx/sc/10 El 
+ []
+
+
+Overfull \hbox (20.34015pt too wide) in paragraph at lines 14--14
+ \OT1/cmr/bx/sc/10 Ma- 
+ []
+
+
+Overfull \hbox (16.71518pt too wide) in paragraph at lines 14--14
+ \OT1/cmr/bx/sc/10 nar 
+ []
+
+Missing character: There is no √ in font cmbx10!
+Missing character: There is no © in font cmbx10!
+
+Overfull \hbox (38.28589pt too wide) in paragraph at lines 15--16
+ []\OT1/cmr/bx/sc/10 Institut 
+ []
+
+
+Overfull \hbox (14.75824pt too wide) in paragraph at lines 15--16
+ \OT1/cmr/bx/sc/10 su- 
+ []
+
+
+Overfull \hbox (30.71515pt too wide) in paragraph at lines 15--16
+ \OT1/cmr/bx/sc/10 prieur 
+ []
+
+
+Overfull \hbox (73.73572pt too wide) in paragraph at lines 15--16
+ \OT1/cmr/bx/sc/10 d'informatique 
+ []
+
+! Undefined control sequence.
+l.19 \includegraphics
+                     [width=0.7\columnwidth]{logoutm}\\
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+Missing character: There is no [ in font nullfont!
+Missing character: There is no w in font nullfont!
+Missing character: There is no i in font nullfont!
+Missing character: There is no d in font nullfont!
+Missing character: There is no t in font nullfont!
+Missing character: There is no h in font nullfont!
+Missing character: There is no = in font nullfont!
+Missing character: There is no 0 in font nullfont!
+Missing character: There is no . in font nullfont!
+Missing character: There is no 7 in font nullfont!
+! Missing number, treated as zero.
+<to be read again> 
+                   ]
+l.19 \includegraphics[width=0.7\columnwidth]
+                                            {logoutm}\\
+A number should have been here; I inserted `0'.
+(If you can't figure out why I needed to see a number,
+look up `weird error' in the index to The TeXbook.)
+
+! Illegal unit of measure (pt inserted).
+<to be read again> 
+                   ]
+l.19 \includegraphics[width=0.7\columnwidth]
+                                            {logoutm}\\
+Dimensions can be in units of em, ex, in, pt, pc,
+cm, mm, dd, cc, nd, nc, bp, or sp; but yours is a new one!
+I'll assume that you meant to say pt, for printer's points.
+To recover gracefully from this error, it's best to
+delete the erroneous units; e.g., type `2' to delete
+two letters. (See Chapter 27 of The TeXbook.)
+
+Missing character: There is no ] in font nullfont!
+Missing character: There is no l in font nullfont!
+Missing character: There is no o in font nullfont!
+Missing character: There is no g in font nullfont!
+Missing character: There is no o in font nullfont!
+Missing character: There is no u in font nullfont!
+Missing character: There is no t in font nullfont!
+Missing character: There is no m in font nullfont!
+
+Overfull \hbox (20.0pt too wide) in paragraph at lines 3--21
+[]
+ []
+
+! Undefined control sequence.
+l.25 {\large
+            {\textbf{\textsc{Rapport de Stage de Fin d'Etudes}}}}\\
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+
+Overfull \hbox (42.2706pt too wide) in paragraph at lines 25--25
+ \OT1/cmr/bx/sc/10 Rapport 
+ []
+
+
+Overfull \hbox (11.65967pt too wide) in paragraph at lines 25--25
+ \OT1/cmr/bx/sc/10 de 
+ []
+
+
+Overfull \hbox (27.47206pt too wide) in paragraph at lines 25--25
+ \OT1/cmr/bx/sc/10 Stage 
+ []
+
+
+Overfull \hbox (11.65967pt too wide) in paragraph at lines 25--25
+ \OT1/cmr/bx/sc/10 de 
+ []
+
+
+Overfull \hbox (16.81935pt too wide) in paragraph at lines 25--25
+ \OT1/cmr/bx/sc/10 Fin 
+ []
+
+
+Overfull \hbox (44.19559pt too wide) in paragraph at lines 25--25
+ \OT1/cmr/bx/sc/10 d'Etudes 
+ []
+
+Missing character: There is no √ in font cmbx10!
+Missing character: There is no © in font cmbx10!
+Missing character: There is no √ in font cmbx10!
+Missing character: There is no © in font cmbx10!
+
+Overfull \hbox (32.94566pt too wide) in paragraph at lines 26--26
+ []\OT1/cmr/bx/sc/10 Prsent 
+ []
+
+
+Overfull \hbox (11.65967pt too wide) in paragraph at lines 26--26
+ \OT1/cmr/bx/sc/10 en 
+ []
+
+
+Overfull \hbox (17.72908pt too wide) in paragraph at lines 26--26
+ \OT1/cmr/bx/sc/10 vue 
+ []
+
+
+Overfull \hbox (11.65967pt too wide) in paragraph at lines 26--26
+ \OT1/cmr/bx/sc/10 de 
+ []
+
+
+Overfull \hbox (54.14555pt too wide) in paragraph at lines 26--26
+ \OT1/cmr/bx/sc/10 l'obtention 
+ []
+
+
+Overfull \hbox (11.65967pt too wide) in paragraph at lines 26--26
+ \OT1/cmr/bx/sc/10 de 
+ []
+
+
+Overfull \hbox (8.78465pt too wide) in paragraph at lines 26--26
+ \OT1/cmr/bx/sc/10 la 
+ []
+
+Missing character: There is no √ in font cmbx10!
+Missing character: There is no © in font cmbx10!
+
+Overfull \hbox (37.2637pt too wide) in paragraph at lines 27--27
+ []\OT1/cmr/bx/sc/10 Licence 
+ []
+
+
+Overfull \hbox (18.91656pt too wide) in paragraph at lines 27--27
+ \OT1/cmr/bx/sc/10 Ap- 
+ []
+
+
+Overfull \hbox (30.50679pt too wide) in paragraph at lines 27--27
+ \OT1/cmr/bx/sc/10 plique 
+ []
+
+
+Overfull \hbox (11.65967pt too wide) in paragraph at lines 27--27
+ \OT1/cmr/bx/sc/10 en 
+ []
+
+
+Overfull \hbox (18.52768pt too wide) in paragraph at lines 27--27
+ \OT1/cmr/bx/sc/10 Sci- 
+ []
+
+
+Overfull \hbox (26.57764pt too wide) in paragraph at lines 27--27
+ \OT1/cmr/bx/sc/10 ences 
+ []
+
+
+Overfull \hbox (9.74301pt too wide) in paragraph at lines 27--27
+ \OT1/cmr/bx/sc/10 et 
+ []
+
+
+Overfull \hbox (27.32625pt too wide) in paragraph at lines 27--27
+ \OT1/cmr/bx/sc/10 Tech- 
+ []
+
+
+Overfull \hbox (24.91653pt too wide) in paragraph at lines 27--27
+ \OT1/cmr/bx/sc/10 nolo- 
+ []
+
+
+Overfull \hbox (18.75128pt too wide) in paragraph at lines 27--27
+ \OT1/cmr/bx/sc/10 gies 
+ []
+
+Missing character: There is no √ in font cmbx10!
+Missing character: There is no © in font cmbx10!
+
+Overfull \hbox (45.25671pt too wide) in paragraph at lines 28--28
+ []\OT1/cmr/bx/sc/10 Mention: 
+ []
+
+
+Overfull \hbox (36.48033pt too wide) in paragraph at lines 28--28
+ \OT1/cmr/bx/sc/10 Rseaux 
+ []
+
+
+Overfull \hbox (13.4166pt too wide) in paragraph at lines 28--28
+ \OT1/cmr/bx/sc/10 in- 
+ []
+
+
+Overfull \hbox (17.83325pt too wide) in paragraph at lines 28--28
+ \OT1/cmr/bx/sc/10 for- 
+ []
+
+
+Overfull \hbox (19.00682pt too wide) in paragraph at lines 28--28
+ \OT1/cmr/bx/sc/10 ma- 
+ []
+
+
+Overfull \hbox (29.93178pt too wide) in paragraph at lines 28--28
+ \OT1/cmr/bx/sc/10 tiques 
+ []
+
+Missing character: There is no S in font nullfont!
+Missing character: There is no p in font nullfont!
+Missing character: There is no √ in font nullfont!
+Missing character: There is no © in font nullfont!
+Missing character: There is no c in font nullfont!
+Missing character: There is no i in font nullfont!
+Missing character: There is no a in font nullfont!
+Missing character: There is no l in font nullfont!
+Missing character: There is no i in font nullfont!
+Missing character: There is no t in font nullfont!
+Missing character: There is no √ in font nullfont!
+Missing character: There is no © in font nullfont!
+Missing character: There is no : in font nullfont!
+Missing character: There is no A in font nullfont!
+Missing character: There is no d in font nullfont!
+Missing character: There is no m in font nullfont!
+Missing character: There is no i in font nullfont!
+Missing character: There is no n in font nullfont!
+Missing character: There is no i in font nullfont!
+Missing character: There is no s in font nullfont!
+Missing character: There is no t in font nullfont!
+Missing character: There is no r in font nullfont!
+Missing character: There is no a in font nullfont!
+Missing character: There is no t in font nullfont!
+Missing character: There is no i in font nullfont!
+Missing character: There is no o in font nullfont!
+Missing character: There is no n in font nullfont!
+Missing character: There is no d in font nullfont!
+Missing character: There is no e in font nullfont!
+Missing character: There is no s in font nullfont!
+Missing character: There is no R in font nullfont!
+Missing character: There is no √ in font nullfont!
+Missing character: There is no © in font nullfont!
+Missing character: There is no s in font nullfont!
+Missing character: There is no e in font nullfont!
+Missing character: There is no a in font nullfont!
+Missing character: There is no u in font nullfont!
+Missing character: There is no x in font nullfont!
+Missing character: There is no e in font nullfont!
+Missing character: There is no t in font nullfont!
+Missing character: There is no S in font nullfont!
+Missing character: There is no e in font nullfont!
+Missing character: There is no r in font nullfont!
+Missing character: There is no v in font nullfont!
+Missing character: There is no i in font nullfont!
+Missing character: There is no c in font nullfont!
+Missing character: There is no e in font nullfont!
+Missing character: There is no s in font nullfont!
+
+Overfull \hbox (18.22226pt too wide) in paragraph at lines 33--33
+ \OT1/cmr/m/n/10 Par: 
+ []
+
+! Undefined control sequence.
+l.34 {\large
+            \textbf{Pr√©nom NOM}}\\
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+Missing character: There is no √ in font cmbx10!
+Missing character: There is no © in font cmbx10!
+
+Overfull \hbox (34.31927pt too wide) in paragraph at lines 34--34
+ []\OT1/cmr/bx/sc/10 Prnom 
+ []
+
+
+Overfull \hbox (28.5554pt too wide) in paragraph at lines 34--34
+ \OT1/cmr/bx/sc/10 NOM 
+ []
+
+! Undefined control sequence.
+l.36 {\huge
+           \textbf{Titre du projet}}\\
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+
+Overfull \hbox (25.6735pt too wide) in paragraph at lines 36--36
+ []\OT1/cmr/bx/sc/10 Titre 
+ []
+
+
+Overfull \hbox (12.77771pt too wide) in paragraph at lines 36--36
+ \OT1/cmr/bx/sc/10 du 
+ []
+
+
+Overfull \hbox (20.70824pt too wide) in paragraph at lines 36--36
+ \OT1/cmr/bx/sc/10 pro- 
+ []
+
+
+Overfull \hbox (13.25688pt too wide) in paragraph at lines 36--36
+ \OT1/cmr/bx/sc/10 jet 
+ []
+
+Missing character: There is no E in font nullfont!
+Missing character: There is no n in font nullfont!
+Missing character: There is no c in font nullfont!
+Missing character: There is no a in font nullfont!
+Missing character: There is no d in font nullfont!
+Missing character: There is no r in font nullfont!
+Missing character: There is no a in font nullfont!
+Missing character: There is no n in font nullfont!
+Missing character: There is no t in font nullfont!
+Missing character: There is no p in font nullfont!
+Missing character: There is no r in font nullfont!
+Missing character: There is no o in font nullfont!
+Missing character: There is no f in font nullfont!
+Missing character: There is no e in font nullfont!
+Missing character: There is no s in font nullfont!
+Missing character: There is no s in font nullfont!
+Missing character: There is no i in font nullfont!
+Missing character: There is no o in font nullfont!
+Missing character: There is no n in font nullfont!
+Missing character: There is no n in font nullfont!
+Missing character: There is no e in font nullfont!
+Missing character: There is no l in font nullfont!
+Missing character: There is no : in font nullfont!
+Missing character: There is no E in font nullfont!
+Missing character: There is no n in font nullfont!
+Missing character: There is no c in font nullfont!
+Missing character: There is no a in font nullfont!
+Missing character: There is no d in font nullfont!
+Missing character: There is no r in font nullfont!
+Missing character: There is no a in font nullfont!
+Missing character: There is no n in font nullfont!
+Missing character: There is no t in font nullfont!
+Missing character: There is no a in font nullfont!
+Missing character: There is no c in font nullfont!
+Missing character: There is no a in font nullfont!
+Missing character: There is no d in font nullfont!
+Missing character: There is no √ in font nullfont!
+Missing character: There is no © in font nullfont!
+Missing character: There is no m in font nullfont!
+Missing character: There is no i in font nullfont!
+Missing character: There is no q in font nullfont!
+Missing character: There is no u in font nullfont!
+Missing character: There is no e in font nullfont!
+Missing character: There is no : in font nullfont!
+Missing character: There is no √ in font cmbx10!
+Missing character: There is no © in font cmbx10!
+Missing character: There is no √ in font cmbx10!
+Missing character: There is no © in font cmbx10!
+
+Overfull \hbox (34.31927pt too wide) in paragraph at lines 46--48
+[]\OT1/cmr/bx/sc/10 Prnom
+ []
+
+
+Overfull \hbox (28.5554pt too wide) in paragraph at lines 46--48
+\OT1/cmr/bx/sc/10 NOM 
+ []
+
+
+Overfull \hbox (34.31927pt too wide) in paragraph at lines 46--48
+\OT1/cmr/bx/sc/10 Prnom
+ []
+
+
+Overfull \hbox (28.5554pt too wide) in paragraph at lines 46--48
+\OT1/cmr/bx/sc/10 NOM 
+ []
+
+Missing character: There is no I in font nullfont!
+Missing character: There is no n in font nullfont!
+Missing character: There is no g in font nullfont!
+Missing character: There is no √ in font nullfont!
+Missing character: There is no © in font nullfont!
+Missing character: There is no n in font nullfont!
+Missing character: There is no i in font nullfont!
+Missing character: There is no e in font nullfont!
+Missing character: There is no u in font nullfont!
+Missing character: There is no r in font nullfont!
+Missing character: There is no R in font nullfont!
+Missing character: There is no & in font nullfont!
+Missing character: There is no D in font nullfont!
+Missing character: There is no M in font nullfont!
+Missing character: There is no a in font nullfont!
+Missing character: There is no √ in font nullfont!
+Missing character: There is no Æ in font nullfont!
+Missing character: There is no t in font nullfont!
+Missing character: There is no r in font nullfont!
+Missing character: There is no e in font nullfont!
+Missing character: There is no a in font nullfont!
+Missing character: There is no s in font nullfont!
+Missing character: There is no s in font nullfont!
+Missing character: There is no i in font nullfont!
+Missing character: There is no s in font nullfont!
+Missing character: There is no t in font nullfont!
+Missing character: There is no a in font nullfont!
+Missing character: There is no n in font nullfont!
+Missing character: There is no t in font nullfont!
+Missing character: There is no R in font nullfont!
+Missing character: There is no √ in font nullfont!
+Missing character: There is no © in font nullfont!
+Missing character: There is no a in font nullfont!
+Missing character: There is no l in font nullfont!
+Missing character: There is no i in font nullfont!
+Missing character: There is no s in font nullfont!
+Missing character: There is no √ in font nullfont!
+Missing character: There is no © in font nullfont!
+Missing character: There is no a in font nullfont!
+Missing character: There is no u in font nullfont!
+Missing character: There is no s in font nullfont!
+Missing character: There is no e in font nullfont!
+Missing character: There is no i in font nullfont!
+Missing character: There is no n in font nullfont!
+Missing character: There is no d in font nullfont!
+Missing character: There is no e in font nullfont!
+Missing character: There is no T in font nullfont!
+Missing character: There is no u in font nullfont!
+Missing character: There is no n in font nullfont!
+Missing character: There is no i in font nullfont!
+Missing character: There is no s in font nullfont!
+Missing character: There is no i in font nullfont!
+Missing character: There is no e in font nullfont!
+Missing character: There is no T in font nullfont!
+Missing character: There is no √ in font nullfont!
+Missing character: There is no © in font nullfont!
+Missing character: There is no l in font nullfont!
+Missing character: There is no √ in font nullfont!
+Missing character: There is no © in font nullfont!
+Missing character: There is no c in font nullfont!
+Missing character: There is no o in font nullfont!
+Missing character: There is no m in font nullfont!
+! Undefined control sequence.
+l.59 \includegraphics
+                     [width=0.4\columnwidth]{logott}\\
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+Missing character: There is no [ in font nullfont!
+Missing character: There is no w in font nullfont!
+Missing character: There is no i in font nullfont!
+Missing character: There is no d in font nullfont!
+Missing character: There is no t in font nullfont!
+Missing character: There is no h in font nullfont!
+Missing character: There is no = in font nullfont!
+Missing character: There is no 0 in font nullfont!
+Missing character: There is no . in font nullfont!
+Missing character: There is no 4 in font nullfont!
+! Missing number, treated as zero.
+<to be read again> 
+                   ]
+l.59 \includegraphics[width=0.4\columnwidth]
+                                            {logott}\\
+A number should have been here; I inserted `0'.
+(If you can't figure out why I needed to see a number,
+look up `weird error' in the index to The TeXbook.)
+
+! Illegal unit of measure (pt inserted).
+<to be read again> 
+                   ]
+l.59 \includegraphics[width=0.4\columnwidth]
+                                            {logott}\\
+Dimensions can be in units of em, ex, in, pt, pc,
+cm, mm, dd, cc, nd, nc, bp, or sp; but yours is a new one!
+I'll assume that you meant to say pt, for printer's points.
+To recover gracefully from this error, it's best to
+delete the erroneous units; e.g., type `2' to delete
+two letters. (See Chapter 27 of The TeXbook.)
+
+Missing character: There is no ] in font nullfont!
+Missing character: There is no l in font nullfont!
+Missing character: There is no o in font nullfont!
+Missing character: There is no g in font nullfont!
+Missing character: There is no o in font nullfont!
+Missing character: There is no t in font nullfont!
+Missing character: There is no t in font nullfont!
+Missing character: There is no √ in font cmr10!
+Missing character: There is no © in font cmr10!
+
+Overfull \hbox (23.0556pt too wide) in paragraph at lines 63--63
+ \OT1/cmr/m/n/10 Anne 
+ []
+
+
+Overfull \hbox (19.1667pt too wide) in paragraph at lines 63--63
+ \OT1/cmr/m/n/10 Uni- 
+ []
+
+
+Overfull \hbox (16.69446pt too wide) in paragraph at lines 63--63
+ \OT1/cmr/m/n/10 ver- 
+ []
+
+
+Overfull \hbox (10.05556pt too wide) in paragraph at lines 63--63
+ \OT1/cmr/m/n/10 si- 
+ []
+
+
+Overfull \hbox (20.02782pt too wide) in paragraph at lines 63--63
+ \OT1/cmr/m/n/10 taire 
+ []
+
+
+Overfull \hbox (2.77779pt too wide) in paragraph at lines 63--63
+ \OT1/cmr/m/n/10 : 
+ []
+
+
+Overfull \hbox (23.33339pt too wide) in paragraph at lines 63--63
+ \OT1/cmr/m/n/10 2015- 
+ []
+
+
+Overfull \hbox (20.00006pt too wide) in paragraph at lines 63--63
+ \OT1/cmr/m/n/10 2016 
+ []
+
+
+! LaTeX Error: The font size command \normalsize is not defined:
+               there is probably something wrong with the class file.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.66 \newpage
+             
+Your command was ignored.
+Type  I <command> <return>  to replace it with another command,
+or  <return>  to continue without it.
+
+[1{/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}])
+! Emergency stop.
+<*> page_garde.tex
+                  
+*** (job aborted, no legal \end found)
+
+ 
+Here is how much of TeX's memory you used:
+ 14 strings out of 494949
+ 251 string characters out of 6178913
+ 50262 words of memory out of 5000000
+ 3342 multiletter control sequences out of 15000+600000
+ 3948 words of font info for 15 fonts, out of 8000000 for 9000
+ 36 hyphenation exceptions out of 8191
+ 20i,4n,18p,96b,179s stack positions out of 5000i,500n,10000p,200000b,80000s
+!  ==> Fatal error occurred, no output PDF file produced!

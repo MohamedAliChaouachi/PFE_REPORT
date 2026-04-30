@@ -1,0 +1,92 @@
+\chapter{Business Understanding}
+\label{chap:business-understanding}
+
+\section{Introduction}
+This chapter presents the industrial background of the project and frames the vehicle tracking challenge in a business-understanding perspective.
+
+\section{Presenting the host organization}
+\subsection{The Host Organization}
+ACCENT is a Tunisian technology company specialized in IoT, embedded systems, and digital monitoring solutions. The company develops connected platforms and intelligent devices to support operational decision-making in different sectors.
+
+\subsection{Business areas}
+ACCENT operates in several business areas, including intelligent transport, smart street lighting, Industry 4.0, and energy monitoring. In the transport domain, GPS traces and onboard sensor streams provide a strong foundation for improving supervision and optimization of vehicle activity.
+
+\section{Presenting the project}
+\subsection{Project's context}
+The project is carried out in a context where fleet operators need better visibility over vehicle routes, behavior, and operational incidents. The availability of historical and real-time tracking data creates an opportunity to extract useful indicators for monitoring and optimization.
+
+\subsection{Problem statement}
+Traditional tracking dashboards often provide raw location points without sufficient analytical interpretation. This limits the ability to detect anomalies, explain vehicle behavior, and support timely operational decisions. In addition, data quality issues such as missing values, noise, and time synchronization gaps complicate reliable analysis.
+
+\subsection{Objectives}
+The project aims to support vehicle tracking by analyzing GPS and onboard sensor data in order to:
+\begin{itemize}
+	\item monitor vehicle movement and route adherence,
+	\item detect abnormal driving or tracking situations,
+	\item improve the quality of operational decisions,
+	\item provide data-driven indicators for optimization.
+\end{itemize}
+
+\section{Project management methodology}
+A project management methodology defines the way the work is organized, planned, monitored, and validated. In this project, the methodology must support both an engineering workflow and a data analysis workflow, because the objective is not limited to software implementation. It also includes understanding vehicle tracking needs, studying GPS and onboard sensor data, preparing reliable datasets, building analytical indicators, and evaluating the results against operational expectations.
+
+The selected approach should therefore make it possible to move progressively from the business problem to the technical solution while keeping room for feedback and iteration. This is particularly important in data-oriented projects, where the quality, availability, and structure of the data can strongly influence the final solution.
+
+\subsection{Methodology Selection and Planning}
+\subsubsection{Different methodologies}
+Several methodologies can be considered for this type of project. The most relevant ones are CRISP-DM, GIMSI, and Scrum, because they cover complementary aspects of data mining, decision support, and iterative project management.
+
+\paragraph{CRISP-DM}
+\ac{CRISP-DM} is a widely used methodology for data mining and data science projects. It structures the project into six main phases: business understanding, data understanding, data preparation, modeling, evaluation, and deployment \cite{chapman2000crispdm}. Its main advantage is that it connects analytical work with business objectives and allows iteration between phases when new findings appear.
+
+For this project, CRISP-DM is relevant because the work starts with a vehicle tracking problem, continues with the analysis of GPS and onboard sensor data, and ends with indicators or models that must be evaluated from an operational point of view.
+
+\paragraph{GIMSI}
+GIMSI is a methodology mainly used for the design of decision-support systems and dashboards. It focuses on identifying strategic objectives, defining relevant indicators, and building tools that help stakeholders make decisions. Its strength lies in the construction of meaningful performance indicators and in the alignment between indicators and organizational goals.
+
+In the context of vehicle tracking, GIMSI could be useful for defining dashboard indicators such as route deviation, stop duration, speed behavior, or service quality. However, it is less detailed than CRISP-DM for the technical phases of data preparation, modeling, and evaluation.
+
+\paragraph{Scrum}
+Scrum is an agile framework based on short development cycles called sprints. It promotes frequent delivery, continuous feedback, and collaboration between the project team and stakeholders. Scrum is effective when the product requirements evolve and when regular demonstrations are needed.
+
+For this project, Scrum can help organize development tasks, but it does not provide a complete process for data exploration, data cleaning, modeling, and analytical validation. It is therefore more suitable as a management framework than as the main data project methodology.
+
+\subsubsection{Compare Methodologies}
+\begin{table}[H]
+\centering
+\caption{Comparison of project management methodologies}
+\begin{tabular}{|p{2.6cm}|p{3.7cm}|p{3.7cm}|p{2.8cm}|}
+\hline
+\textbf{Methodology} & \textbf{Strengths} & \textbf{Limitations} & \textbf{Suitability} \\
+\hline
+CRISP-DM & Clear phases for data projects, strong link between business goals and analytical work, iterative process & Less focused on sprint-based software delivery & Very suitable for GPS and sensor data analysis \\
+\hline
+GIMSI & Strong focus on decision indicators and dashboard objectives & Limited guidance for data preparation and modeling & Useful for KPI definition, but not sufficient alone \\
+\hline
+Scrum & Flexible, iterative, encourages regular feedback & Does not define data mining phases & Useful for organizing tasks, but not as the main methodology \\
+\hline
+\end{tabular}
+\end{table}
+
+This comparison shows that CRISP-DM is the most appropriate methodology for the main structure of the project. GIMSI can inspire the definition of decision indicators, while Scrum can support task organization during implementation.
+
+\subsubsection{Methodology Chosen: CRISP-DM}
+The methodology chosen for this project is CRISP-DM. This choice is justified by the nature of the work, which depends heavily on data understanding, data preparation, modeling, and evaluation. CRISP-DM also provides a logical progression from the initial business need to the final deployment of the solution.
+
+Another important reason for choosing CRISP-DM is its iterative character. If the exploratory analysis reveals missing values, noisy GPS points, synchronization problems, or insufficient variables, the project can return to an earlier phase and improve the data or refine the objective before continuing.
+
+\subsubsection{Project plan using CRISP-DM}
+The project plan follows the six phases of CRISP-DM:
+\begin{itemize}
+	\item \textbf{Business understanding:} define the project context, the tracking problem, and the expected operational objectives.
+	\item \textbf{Data understanding:} identify the available GPS and onboard sensor data, describe the variables, and assess the initial data quality.
+	\item \textbf{Data preparation:} clean the data, handle missing or inconsistent values, align timestamps, and build useful features.
+	\item \textbf{Modeling:} select and apply analytical techniques suitable for monitoring, anomaly detection, or optimization.
+	\item \textbf{Evaluation:} compare the results with the business objectives and verify whether the solution is useful for vehicle tracking supervision.
+	\item \textbf{Deployment:} prepare the final outputs, indicators, or integration strategy for operational use.
+\end{itemize}
+
+This plan gives the project a structured path while allowing feedback between phases whenever the data or the evaluation results require adjustments.
+
+\section{Conclusion}
+This chapter established the organizational and business context of the project, clarified the main problem, and defined the objectives that guide the following CRISP-DM phases.

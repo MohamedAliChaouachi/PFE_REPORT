@@ -1,0 +1,70 @@
+% =============================================================================
+%  CHAPTER TEMPLATE
+%  Copy this file for each chapter and rename accordingly.
+%  Each chapter MUST have a partial introduction and partial conclusion.
+% =============================================================================
+
+\chapter{Chapter Title Here}
+\label{chap:chapterN}
+
+% --- Partial Introduction (required) ---
+% Announce what this chapter covers and why it matters in the context of the project.
+This chapter presents... [Describe the scope and purpose of this chapter.
+Explain how it connects to the overall project objectives stated in the
+Introduction Générale.]
+
+% =============================================================================
+\section{First Section Title}
+\label{sec:chN-sec1}
+
+Write your content here. Remember to cite sources using \verb|\cite{key}|,
+which renders as a bracketed number, e.g., \cite{example2024}.
+
+When referencing figures, use expressions like: ``as shown in \figref{fig:chN-example}''
+or ``see \figref{fig:chN-example}.'' Never write ``the figure below.''
+
+% --- Example figure ---
+\begin{figure}[H]
+  \centering
+  % \includegraphics[width=0.8\textwidth]{figures/your-image.png}
+  \caption{Description of the figure content.}
+  \label{fig:chN-example}
+\end{figure}
+
+% --- Example table ---
+When referencing tables: ``as shown in \tabref{tab:chN-example}.''
+
+\begin{table}[H]
+  \caption{Description of the table content.}
+  \label{tab:chN-example}
+  \centering
+  \begin{tabular}{lcc}
+    \toprule
+    \textbf{Criterion} & \textbf{Option A} & \textbf{Option B} \\
+    \midrule
+    Performance   & High   & Medium \\
+    Scalability   & Medium & High   \\
+    Ease of use   & High   & Low    \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+% =============================================================================
+\section{Second Section Title}
+\label{sec:chN-sec2}
+
+Continue your content...
+
+\subsection{A Subsection}
+\label{subsec:chN-sub1}
+
+More detailed content. When comparing technologies or tools, always justify
+your choice with a structured comparison.
+
+% =============================================================================
+% --- Partial Conclusion (required) ---
+\section*{Conclusion}  % unnumbered so it doesn't appear as a regular section
+\addcontentsline{toc}{section}{Conclusion}
+
+This chapter presented... [Summarize the key points covered.]
+The next chapter will address... [Transition to the following chapter.]

@@ -1,0 +1,23 @@
+i am on my final year graduiation project with my partner (me :mohamed ali chaouachi , partner : mohamed amine bouhlali) . we are doing internship in accent (1.	Company Presentation
+2.1.	Presentation
+ACCENT is an industrial company specialized in the electronic industry involving M2M/IoT communication technologies, development, and related research in embedded electronic systems. This company was founded in 2018 in Tunisia in the technopole of Manouba.
+
+2.2.	Services Offered
+ 
+The company ACCENT offers several services such as:
+- Accentify IoT Platform: Using ready-to-use IoT platforms that allow the user to connect to their company or activity for monitoring.
+- Hardware Design: Designing connected systems according to customer requirements.
+- IoT Acceleration: Providing expertise to companies wishing to start an IoT activity with the fastest possible time to market.
+- IoT Integration: Transferring connected devices to a dedicated platform for more data.
+- Prototyping: Optimizing cost and manufacturing time.
+ 
+2.3.	 Business Sectors
+ 
+ACCENT offers several solutions in different business sectors such as:
+ 
+- Intelligent Transport: Using CAN bus and BLE Network to connect wireless sensors.
+- Street Lighting: Mesh-based solution based on BLE 5.2, low-cost deployment
+- Industry 4.0: Control, data collection, and display.
+- Energy Monitoring: Multi-dimensional data collection and client business projection and real-time processing to generate notifications and alerts.
+) the year 2025/2026 and company supervisor :Baaziz Rafik , ISAMM(ISAMM Higher Institute of Arts and Multimedia Manouba) supervisor : Rihab HMAIED
+i gave you the general structre in image using crisp_dm (use the skill)

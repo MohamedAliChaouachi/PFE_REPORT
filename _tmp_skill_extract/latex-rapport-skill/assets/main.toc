@@ -1,0 +1,6 @@
+\babel@toc {english}{}\relax 
+\contentsline {chapter}{\numberline {1}Chapter Title Here}{1}{chapter.1}%
+\contentsline {section}{\numberline {1.1}First Section Title}{1}{section.1.1}%
+\contentsline {section}{\numberline {1.2}Second Section Title}{1}{section.1.2}%
+\contentsline {subsection}{\numberline {1.2.1}A Subsection}{1}{subsection.1.2.1}%
+\contentsline {section}{Conclusion}{1}{subsection.1.2.1}%

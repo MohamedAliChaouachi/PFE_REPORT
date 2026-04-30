@@ -1,0 +1,72 @@
+\documentclass[pfe ,titlesmallcaps]{isipfe}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\graphicspath{{./Figures/}}
+\usepackage{hyperref}
+\usepackage{algorithm}
+\usepackage{algorithmic}
+\usepackage{float}
+\usepackage{acronym}
+\usepackage{textcomp}
+\usepackage[english]{babel}
+ 
+\begin{document}  
+
+\frontmatter
+
+\title{Intelligent analysis of GPS data and onboard sensors for the monitoring and optimization of vehicle tracking}
+\author{Mohamed Ali Chaouachi \\ Mohamed Amine Bouhlali}
+
+\input{page_garde}
+\input{dedicaces}
+\input{remerciement}
+
+\setcounter{secnumdepth}{4}
+\setcounter{tocdepth}{4}
+\tableofcontents
+
+
+\listoffigures
+\listoftables
+\input{acronymes}
+
+\mainmatter
+%%%%% Introduction
+\input{chap_intro}
+
+%%%%% Chapter one
+\input{chap_01}
+
+%%%%% Chapter two
+\input{chap_02}
+
+%%%%% Chapter three
+\input{chap_03}
+
+%%%%% Chapter four
+\input{chap_04}
+
+%%%%% Chapter five
+\input{chap_05}
+
+%%%%% Chapter six
+\input{chap_06}
+
+%%%%% To add new chapter, you should first add a chap_xx.tex file to the folder and add the following line
+% \input{chap_xx}
+
+%%%%% Conclusion
+\input{chap_conclusion}
+
+%\appendix
+
+
+\backmatter
+
+
+%%%%% Bibliography, in BibTeX format (the references.bib file)
+\nocite{*}
+\bibliography{references}
+
+
+\end{document}

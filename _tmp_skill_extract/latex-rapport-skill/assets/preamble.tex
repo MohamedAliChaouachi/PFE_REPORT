@@ -1,0 +1,179 @@
+% =============================================================================
+%  PREAMBLE — Packages and formatting settings
+%  ISI PFE/SFE Report Template
+% =============================================================================
+
+% --- Encoding & Language ---
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+% For French reports, replace the line above with:
+% \usepackage[french]{babel}
+
+% --- Fonts ---
+% Body: Times New Roman equivalent (12pt set in \documentclass)
+\usepackage{newtxtext,newtxmath}
+% Titles: Helvetica (closest to Arial available in LaTeX)
+\usepackage{helvet}
+
+% --- Page Layout ---
+% Margins: 2cm top/bottom/right, 3cm left (includes binding margin)
+% Header at 1.5cm, footer at 1.5cm from edge
+\usepackage[a4paper,
+  top=2cm,
+  bottom=2cm,
+  left=3cm,
+  right=2cm,
+  headheight=1.5cm,
+  footskip=1.5cm
+]{geometry}
+
+% --- Line Spacing ---
+\usepackage{setspace}
+\onehalfspacing  % 1.5 line spacing as required
+
+% --- Headers & Footers ---
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}                              % Clear all
+\fancyfoot[R]{\thepage}                 % Page number bottom-right
+\renewcommand{\headrulewidth}{0pt}      % No header line
+\renewcommand{\footrulewidth}{0pt}      % No footer line
+
+% Optional: chapter name in header (uncomment if desired)
+% \fancyhead[L]{\small\leftmark}
+% \renewcommand{\headrulewidth}{0.4pt}
+
+% --- Title Formatting ---
+\usepackage{titlesec}
+
+% Chapter: Arial 14pt Bold
+\titleformat{\chapter}[display]
+  {\normalfont\fontsize{14}{17}\bfseries\sffamily}
+  {\chaptertitlename\ \thechapter}{12pt}
+  {\fontsize{14}{17}\bfseries\sffamily}
+\titlespacing*{\chapter}{0pt}{-20pt}{20pt}
+
+% Section: Arial 13pt Bold
+\titleformat{\section}
+  {\normalfont\fontsize{13}{16}\bfseries\sffamily}
+  {\thesection}{1em}{}
+
+% Subsection: Arial 12pt Bold
+\titleformat{\subsection}
+  {\normalfont\fontsize{12}{15}\bfseries\sffamily}
+  {\thesubsection}{1em}{}
+
+% Subsubsection: Arial 12pt Bold (level 4 — use sparingly)
+\titleformat{\subsubsection}
+  {\normalfont\fontsize{12}{15}\bfseries\sffamily}
+  {\thesubsubsection}{1em}{}
+
+% --- Figures & Tables ---
+\usepackage{graphicx}
+\graphicspath{{figures/}{logos/}}
+
+\usepackage{float}
+\usepackage{array, booktabs, tabularx, longtable}
+
+% Caption formatting per ISI norms
+\usepackage{caption}
+% Figures: caption below, centered, "Figure X.Y:" bold
+\captionsetup[figure]{
+  position=below,
+  justification=centering,
+  labelfont=bf,
+  font={small},
+  labelsep=colon,
+  skip=8pt
+}
+% Tables: caption above, left-aligned, "Table X.Y:" bold
+\captionsetup[table]{
+  position=above,
+  justification=raggedright,
+  singlelinecheck=false,
+  labelfont=bf,
+  font={small},
+  labelsep=colon,
+  skip=8pt
+}
+
+% Number figures and tables by chapter: Figure 2.3, Table 1.1, etc.
+\usepackage{chngcntr}
+\counterwithin{figure}{chapter}
+\counterwithin{table}{chapter}
+
+% --- Table of Contents ---
+\usepackage{tocloft}
+% Ensure dots in ToC
+\renewcommand{\cftchapleader}{\cftdotfill{\cftdotsep}}
+
+% --- Hyperlinks (invisible borders) ---
+\usepackage[hidelinks]{hyperref}
+
+% --- Bibliography ---
+\usepackage{cite}  % For numeric [1,2,3] citations in order of appearance
+
+% --- Code Listings (IT project) ---
+\usepackage{listings}
+\usepackage{xcolor}
+
+\definecolor{codebg}{RGB}{248,248,248}
+\definecolor{codegreen}{RGB}{0,128,0}
+\definecolor{codegray}{RGB}{128,128,128}
+\definecolor{codeblue}{RGB}{0,0,180}
+
+\lstset{
+  backgroundcolor=\color{codebg},
+  basicstyle=\ttfamily\small,
+  breaklines=true,
+  captionpos=b,
+  commentstyle=\color{codegreen},
+  keywordstyle=\color{codeblue}\bfseries,
+  numberstyle=\tiny\color{codegray},
+  numbers=left,
+  numbersep=8pt,
+  frame=single,
+  framerule=0.5pt,
+  rulecolor=\color{codegray},
+  showstringspaces=false,
+  stringstyle=\color{red!60!black},
+  tabsize=2,
+  xleftmargin=1.5em,
+  framexleftmargin=1.5em
+}
+
+% --- Math ---
+\usepackage{amsmath, amssymb}
+
+% --- Lists ---
+\usepackage{enumitem}
+\setlist{nosep, leftmargin=*}  % Compact lists
+
+% --- Appendices ---
+\usepackage[toc, page]{appendix}
+
+% --- PDF inclusion (for including scanned pages, etc.) ---
+\usepackage{pdfpages}
+
+% --- Glossary / Abbreviations (optional) ---
+% Uncomment the following to use the glossaries package:
+% \usepackage[acronym, nonumberlist, toc]{glossaries}
+% \makeglossaries
+% Define acronyms in a separate file or here:
+% \newacronym{api}{API}{Application Programming Interface}
+% \newacronym{rest}{REST}{Representational State Transfer}
+
+% --- Custom Commands ---
+% Shortcut for referencing figures and tables in text
+\newcommand{\figref}[1]{Figure~\ref{#1}}
+\newcommand{\tabref}[1]{Table~\ref{#1}}
+\newcommand{\chapref}[1]{Chapter~\ref{#1}}
+\newcommand{\secref}[1]{Section~\ref{#1}}
+
+% =============================================================================
+%  METADATA (update with your info)
+% =============================================================================
+\title{Your Project Title Here}
+\author{Your Full Name}
+\date{Academic Year 2025--2026}

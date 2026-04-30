@@ -1,0 +1,48 @@
+{
+  "latex-workshop.latex.tools": [
+    {
+      "name": "pdflatex-miktex",
+      "command": "C:\\Users\\Khawla\\AppData\\Local\\Programs\\MiKTeX\\miktex\\bin\\x64\\pdflatex.exe",
+      "args": [
+        "-synctex=1",
+        "-interaction=nonstopmode",
+        "-file-line-error",
+        "%DOC%"
+      ]
+    },
+    {
+      "name": "texify-miktex",
+      "command": "C:\\Users\\Khawla\\AppData\\Local\\Programs\\MiKTeX\\miktex\\bin\\x64\\texify.exe",
+      "args": [
+        "--pdf",
+        "--synctex=1",
+        "--batch",
+        "--tex-option=--interaction=nonstopmode",
+        "--tex-option=--file-line-error",
+        "%DOCFILE%"
+      ]
+    },
+    {
+      "name": "bibtex-miktex",
+      "command": "C:\\Users\\Khawla\\AppData\\Local\\Programs\\MiKTeX\\miktex\\bin\\x64\\bibtex.exe",
+      "args": [
+        "%DOCFILE%"
+      ]
+    }
+  ],
+  "latex-workshop.latex.recipes": [
+    {
+      "name": "pdflatex (MiKTeX)",
+      "tools": [
+        "pdflatex-miktex"
+      ]
+    },
+    {
+      "name": "texify (MiKTeX)",
+      "tools": [
+        "texify-miktex"
+      ]
+    }
+  ],
+  "latex-workshop.latex.recipe.default": "first"
+}

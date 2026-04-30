@@ -1,0 +1,23 @@
+\chapter{Data Preparation}
+\label{chap:data-preparation}
+
+\section*{Introduction}
+This phase converts the raw tracking data into a structured dataset ready for modeling.
+
+\section{Data Selection}
+Relevant records are selected according to the project objective. Irrelevant, incomplete, or duplicated observations are excluded to reduce noise and improve reproducibility.
+
+\section{Data Cleaning}
+The cleaning process handles missing values, inconsistent timestamps, invalid coordinates, and duplicated messages. Sensor spikes and GPS jumps are reviewed to reduce the impact of measurement noise.
+
+\section{Data Integration}
+GPS records and onboard sensor data are aligned using time information and, when needed, vehicle identifiers. This integration step makes it possible to study motion behavior and contextual signals together.
+
+\section{Feature Engineering}
+This is a key step in the project. Derived features may include speed variation, stop duration, trip segments, heading changes, trajectory stability, and route deviation indicators. These features help turn raw streams into meaningful variables for analysis.
+
+\section{Data Formatting}
+The final dataset is normalized, encoded if necessary, and split into training, validation, and test subsets using a strategy that preserves temporal consistency.
+
+\section*{Conclusion}
+The result of this phase is a reproducible and analysis-ready dataset that can be used in the modeling stage.

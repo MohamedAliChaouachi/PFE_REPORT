@@ -1,0 +1,56 @@
+% =============================================================================
+%  ISI PFE/SFE Report — LaTeX Template (Overleaf-ready)
+%  Conforms to: Guide de Rédaction, ISI, Université de Tunis El Manar
+%  Template language: English (switch babel option for French)
+% =============================================================================
+
+\documentclass[12pt, a4paper, oneside]{report}
+
+% --- Load preamble (all packages and settings) ---
+\input{preamble}
+
+% =============================================================================
+%  DOCUMENT
+% =============================================================================
+\begin{document}
+
+% ---- Front Matter (no page numbers) ----
+\pagenumbering{gobble}
+
+% Cover page
+\input{cover}
+\newpage\thispagestyle{empty}\mbox{}\newpage  % Blank page after cover
+
+% Internal title page (same content as cover, on normal paper)
+\input{cover}
+\newpage
+
+% Table of Contents
+\tableofcontents
+\newpage
+
+% List of Figures
+\listoffigures
+\newpage
+
+% List of Tables
+\listoftables
+\newpage
+
+% List of Abbreviations (uncomment if using glossaries)
+% \printglossary[type=\acronymtype, title=List of Abbreviations]
+% \newpage
+
+% ---- Body (Arabic page numbers starting at 1) ----
+\pagenumbering{arabic}
+\setcounter{page}{1}
+\pagestyle{fancy}
+
+% Sample chapter content
+\input{chapter-template}
+
+% ---- Back Matter ----
+
+% Bibliography and appendices can be added once the full folder structure exists.
+
+\end{document}
